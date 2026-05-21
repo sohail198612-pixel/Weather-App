@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ultra Weather Pro</title>
+
+<!-- Font Awesome -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="glow g1"></div>
+<div class="glow g2"></div>
+<div class="glow g3"></div>
+
+<div class="card">
+
+<div class="search">
+<input id="city" placeholder="Search city...">
+<button onclick="searchCity()"><i class="fa fa-search"></i></button>
+<button onclick="geo()"><i class="fa fa-location-crosshairs"></i></button>
+</div>
+
+<div class="city" id="name">Weather Pro</div>
+
+<div class="icon" id="icon">
+<i class="fa-solid fa-cloud-sun"></i>
+</div>
+
+<div class="temp" id="temp">--°C</div>
+<div style="text-align:center" id="desc">Search city</div>
+
+<div class="grid">
+
+<div class="box"><i class="fa-solid fa-droplet"></i> Humidity <br><b id="hum">-</b></div>
+<div class="box"><i class="fa-solid fa-wind"></i> Wind <br><b id="wind">-</b></div>
+
+<div class="box"><i class="fa-solid fa-temperature-half"></i> Pressure <br><b id="press">-</b></div>
+<div class="box"><i class="fa-solid fa-hand-holding-heart"></i> Feels Like <br><b id="feel">-</b></div>
+
+<div class="box"><i class="fa-solid fa-eye"></i> Visibility <br><b id="vis">-</b></div>
+<div class="box"><i class="fa-solid fa-location-dot"></i> Location <br><b id="loc">-</b></div>
+
+</div>
+
+</div>
+
+<div class="toast" id="toast"></div>
+
+<script src="app.js"></script>
+
+</body>
+</html>

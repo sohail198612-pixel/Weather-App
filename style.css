@@ -1,0 +1,145 @@
+body{
+margin:0;
+font-family:Segoe UI;
+background: radial-gradient(circle at top,#1b2a49,#0f172a,#050816);
+color:white;
+display:flex;
+justify-content:center;
+align-items:center;
+height:100vh;
+overflow:hidden;
+}
+
+/* glowing background */
+.glow{
+position:absolute;
+width:300px;
+height:300px;
+border-radius:50%;
+filter:blur(90px);
+opacity:0.4;
+animation:float 8s infinite alternate;
+}
+
+.g1{background:#00c6ff;top:-80px;left:-80px;}
+.g2{background:#ff00cc;bottom:-80px;right:-80px;}
+.g3{background:#ffe600;top:50%;left:40%;}
+
+@keyframes float{
+0%{transform:translate(0,0);}
+100%{transform:translate(40px,60px);}
+}
+
+/* card */
+.card{
+width:450px;
+padding:25px;
+border-radius:25px;
+background:rgba(255,255,255,0.08);
+backdrop-filter:blur(25px);
+box-shadow:0 0 40px rgba(0,255,255,0.1);
+transition:0.3s;
+}
+
+.card:hover{
+transform:scale(1.02);
+box-shadow:0 0 60px rgba(0,255,255,0.25);
+}
+
+/* search */
+.search{
+display:flex;
+gap:10px;
+margin-bottom:15px;
+}
+
+input{
+flex:1;
+padding:12px;
+border:none;
+border-radius:12px;
+outline:none;
+transition:0.3s;
+}
+
+input:focus{
+box-shadow:0 0 10px #00c6ff;
+}
+
+button{
+padding:12px;
+border:none;
+border-radius:12px;
+cursor:pointer;
+background:#00c6ff;
+color:white;
+transition:0.3s;
+}
+
+button:hover{
+background:#00ffcc;
+transform:scale(1.1);
+}
+
+/* city */
+.city{
+font-size:22px;
+font-weight:bold;
+text-align:center;
+}
+
+/* icon */
+.icon{
+font-size:60px;
+text-align:center;
+margin:10px;
+transition:0.3s;
+}
+
+.icon:hover{
+transform:rotate(10deg) scale(1.2);
+}
+
+/* temp */
+.temp{
+font-size:55px;
+text-align:center;
+font-weight:bold;
+}
+
+/* grid */
+.grid{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:10px;
+margin-top:20px;
+}
+
+.box{
+background:rgba(255,255,255,0.07);
+padding:12px;
+border-radius:15px;
+transition:0.3s;
+cursor:pointer;
+}
+
+.box:hover{
+background:rgba(0,255,255,0.2);
+transform:translateY(-5px);
+}
+
+/* small text */
+small{
+opacity:0.7;
+}
+
+/* toast */
+.toast{
+position:fixed;
+bottom:20px;
+background:#000;
+padding:10px 20px;
+border-radius:20px;
+display:none;
+}
+.toast.show{display:block;}
