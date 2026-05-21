@@ -155,44 +155,59 @@ height:auto;
 overflow:auto;
 }
 
-/* card full width */
+/* card thori choti */
 .card{
-width:100%;
-padding:18px;
-border-radius:18px;
+width:95%;
+padding:15px;
 }
 
-/* search vertical */
+/* search SAME LINE rahe */
 .search{
-flex-direction:column;
+flex-direction:row;
+gap:6px;
 }
 
-input,button{
-width:100%;
+/* input chota */
+input{
+padding:8px;
+font-size:14px;
+}
+
+/* button normal */
+button{
+padding:8px 10px;
+font-size:14px;
 }
 
 /* text sizes */
 .city{
-font-size:18px;
+font-size:16px;
 }
 
 .temp{
-font-size:40px;
+font-size:35px;
 }
 
 .icon{
-font-size:45px;
+font-size:40px;
 }
 
-/* grid 1 column */
+/* grid SAME 2 columns */
 .grid{
-grid-template-columns:1fr;
+grid-template-columns:1fr 1fr;
+gap:8px;
 }
 
-/* glow smaller */
+/* box choti */
+.box{
+padding:10px;
+font-size:13px;
+}
+
+/* glow halka */
 .glow{
-width:200px;
-height:200px;
+width:180px;
+height:180px;
 }
 
 }
@@ -204,39 +219,50 @@ height:200px;
 @media (min-width:601px) and (max-width:1024px){
 
 body{
-padding:20px;
+padding:15px;
 height:auto;
 overflow:auto;
 }
 
 /* card medium */
 .card{
-width:80%;
+width:85%;
 }
 
-/* text adjust */
+/* search same */
+.search{
+gap:8px;
+}
+
+/* input thora adjust */
+input{
+padding:10px;
+font-size:15px;
+}
+
+button{
+padding:10px 12px;
+}
+
+/* text */
 .city{
 font-size:20px;
 }
 
 .temp{
-font-size:48px;
+font-size:45px;
 }
 
-.icon{
-font-size:55px;
-}
-
-/* grid stays 2 but better spacing */
+/* grid SAME */
 .grid{
 grid-template-columns:1fr 1fr;
-gap:12px;
+gap:10px;
 }
 
-/* glow adjust */
+/* glow */
 .glow{
-width:250px;
-height:250px;
+width:220px;
+height:220px;
 }
 
 }
