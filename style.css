@@ -143,3 +143,100 @@ border-radius:20px;
 display:none;
 }
 .toast.show{display:block;}
+
+/* =========================
+   📱 MOBILE (max 600px)
+========================= */
+@media (max-width:600px){
+
+body{
+padding:10px;
+height:auto;
+overflow:auto;
+}
+
+/* card full width */
+.card{
+width:100%;
+padding:18px;
+border-radius:18px;
+}
+
+/* search vertical */
+.search{
+flex-direction:column;
+}
+
+input,button{
+width:100%;
+}
+
+/* text sizes */
+.city{
+font-size:18px;
+}
+
+.temp{
+font-size:40px;
+}
+
+.icon{
+font-size:45px;
+}
+
+/* grid 1 column */
+.grid{
+grid-template-columns:1fr;
+}
+
+/* glow smaller */
+.glow{
+width:200px;
+height:200px;
+}
+
+}
+
+
+/* =========================
+   📲 TABLET (601px - 1024px)
+========================= */
+@media (min-width:601px) and (max-width:1024px){
+
+body{
+padding:20px;
+height:auto;
+overflow:auto;
+}
+
+/* card medium */
+.card{
+width:80%;
+}
+
+/* text adjust */
+.city{
+font-size:20px;
+}
+
+.temp{
+font-size:48px;
+}
+
+.icon{
+font-size:55px;
+}
+
+/* grid stays 2 but better spacing */
+.grid{
+grid-template-columns:1fr 1fr;
+gap:12px;
+}
+
+/* glow adjust */
+.glow{
+width:250px;
+height:250px;
+}
+
+}
